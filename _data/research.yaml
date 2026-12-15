@@ -32,7 +32,7 @@ papers:
     paper: https://arxiv.org/abs/2507.16946
     video: https://www.youtube.com/watch?v=0qSFM6lNc7k
     project: https://zenodo.org/records/16283853
-  - title: "Local Scale Equivariance with Deep Equilibrium Canonicalizer in the Latent Space"
+  - title: "Local Scale Equivariance with Latent Deep Equilibrium Canonicalizer"
     venue: ICCV 2025
     authors:
       - name: Md Ashiqur Rahman
@@ -46,17 +46,17 @@ papers:
     paper: https://arxiv.org/abs/2508.14187
     code: https://github.com/ashiq24/local-scale-equivariance
     project: https://ashiq24.github.io/local-scale-equivariance/
-  - title: "Dynamic Multi-Object 3D Grounding with Language Informed Spatial Attention"
+  - title: "Multi-Object 3D Grounding with Dynamic Modules and Language-Informed Spatial Attention"
     venue: NeurIPS 2024
     authors:
-      - name: Haomeng Zheng
+      - name: Haomeng Zhang
       - name: <b>Chiao-An Yang</b>
       - name: Raymond A. Yeh
     video: https://www.youtube.com/watch?v=U_2FcJqpJo0&feature=youtu.be
     pdf: https://arxiv.org/pdf/2410.22306
     project: https://haomengz.github.io/dlisa/
     teaser: resource/projects/LISA/teaser.png
-    code: https://github.com/ca-joe-yang/discard-in-subsampling
+    code: https://github.com/haomengz/D-LISA
   - title: "Deep Nets with Subsampling Layers Unwittingly Discard Useful Activations at Test-Time"
     venue: ECCV 2024
     authors:
@@ -80,7 +80,7 @@ papers:
     project: https://www.amberyzheng.com/lto/
     teaser: resource/projects/LTO/teaser.png
     code: https://github.com/amberyzheng/LTO
-  - title: Consistent and Multi-scale Scene Graph Transformer for Semantic-Guided Image Outpainting
+  - title: Consistent and Multi-Scale Scene Graph Transformer for Semantic-Guided Image Outpainting
     venue: ICIP 2023
     authors:
       - name: <b>Chiao-An Yang</b>
@@ -92,6 +92,14 @@ papers:
     # project: ""
     teaser: resource/projects/MultiSGE/teaser.png
     # slide: resource/projects/SGE/slide.pdf
+  - title: "Target-Free Text-guided Image Manipulation"
+    venue: AAAI 2023
+    authors:
+      - name: Wan-Cyuan Fan
+      - name: Cheng-Fu Yang
+      - name: <b>Chiao-An Yang</b>
+      - name: Yu-Chiang Frank Wang
+    paper: https://arxiv.org/abs/2211.14544
   - title: "Scene Graph Expansion for Semantics-Guided Image Outpainting"
     venue: CVPR 2022
     authors:
@@ -128,7 +136,7 @@ papers:
       - name: Yen-Yu Lin
       - name: Yung-Yu Chuang
     # poster: resource/projects/SGE/poster.png
-    paper: https://ieeexplore.ieee.org/document/9506634
+    paper: https://ieeexplore.ieee.org/document/9506160
     # project: ""
     video: https://youtu.be/mLQ9bxTWP8w
     teaser: resource/projects/SoftRank/teaser.png

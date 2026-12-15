@@ -520,6 +520,13 @@ figcaption {
   width: 36px;
   height: 36px;
 }
+.social-icons .cv-link {
+  align-items: center;
+  height: 36px;
+  font-weight: 700;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
 
 .news-list {
   display: grid;

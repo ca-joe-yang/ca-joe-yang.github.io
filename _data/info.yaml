@@ -1,10 +1,10 @@
 name: Chiao-An Yang
 gscholar: "https://scholar.google.com/citations?user=f1fIHBYAAAAJ&hl=zh-TW&oi=sra"
 github: "https://github.com/ca-joe-yang"
-orcid: "https://orcid.org/my-orcid?orcid=0000-0003-1947-1331"
+orcid: "https://orcid.org/0000-0003-1947-1331"
 email: "yang2300@purdue.edu"
 # twitter: "https://twitter.com/"
-# cv: "/resource/cv.pdf"
+cv: "/resource/cv.pdf"
 
 bio: |
   <p>
@@ -16,7 +16,7 @@ bio: |
   </p>
   <p>
     I am fortunate to have interned at
-    <a href="https://research.nvidia.com/">NVIDIA Research</a> (2025) and
+    <a href="https://research.nvidia.com/">NVIDIA Research</a> (2025, 2026) and
     <a href="https://www.merl.com/">MERL</a> (2024).
     I received my Bachelor's and Master's degrees from
     <a href="https://www.ntu.edu.tw/english/">National Taiwan University</a>, advised by Prof.
